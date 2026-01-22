@@ -12,16 +12,14 @@ It also has placeholder support, like if you have `<shortdate>` and `<longtime>`
 
 You can view the placeholders below:
 
-* `<user>`: Gets the current user name (Ex: joe)
-* `<host>`: Gets the current host name
-* `<currentdirectory>`: Gets the current directory
+* `<user>`: Gets the current user name
 * `<shortdate>`: Gets the system date in MM/DD/YYYY format (Ex: 12/7/2018)
 * `<longdate>`: Gets the system date in `<DayName>`, `<MonthName>` DD, YYYY format (Ex: Friday, December 7, 2018)
 * `<shorttime>`: Gets the system time in HH:MM format (Ex: 4:30)
 * `<longtime>`: Gets the system time in HH:MM:SS AM/PM format (Ex: 4:30:10 PM)
 * `<timezone>`: Gets the system standard time zone (Ex: Egypt Standard Time)
 * `<summertimezone>`: Gets the system daylight saving time zone (Ex: Syria Daylight Time)
-* `<system>`: Gets the operating system
+* `<system>`: gets the current operating system.
 
 If no arguments are specified, the text editor shell will open to the path of MOTD text file.
 

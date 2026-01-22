@@ -1227,22 +1227,3 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 5. Fixed injected commands failing with a shell error
 6. Fixed newline on input line in cmdinject argument
 7. Added help page for real cmdline args for KS
-
-## KS 0.0.12.3 (12/8/2020)
-
-1. Fixed artifacts in Swahili
-2. Fixed inconsistencies regarding rexec command
-3. Fixed RPC commands not listening
-
-## KS 0.0.13.0 (12/20/2020)
-
-1. Added SHA512 encryption algorithm
-2. Added SFTP
-3. Fixed console formats in FTP and SFTP
-4. Added new string placeholder for host name
-5. Added custom shell prompt style
-6. Fixed password field being accessible to mods
-
-## KS 0.0.13.1 (12/24/2020)
-
-1. Added current directory placeholder
