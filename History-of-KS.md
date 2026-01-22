@@ -1060,11 +1060,6 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 12. Added SHA1 algorithm to `sumfile` and test shell
 13. Added `sumfiles` command
 
-## KS 0.0.8.6 (7/14/2021)
-
-1. Removed `speak` command
-2. Backported improvements to login and screensaver from 0.0.16.0
-
 ## KS 0.0.9 (4/23/2020)
 
 This release is probably the smallest major release because we have time constraints and the volume of work. We promise that the next major release, 0.0.10, will bring many features, bug fixes, and more.
@@ -1162,13 +1157,7 @@ We can't support terrorism, so we've removed Turkish language as part of the cha
 1. Fixed messup on console output redirection
 2. Added notification when config fails to be read
 
-## KS 0.0.11.2 (7/4/2021)
-
-1. Fixed NullReferenceException when trying to get symlink target (Backported)
-
 ## KS 0.0.12.0, a huge release (11/6/2020)
-
-This release is a huge release, so what's new is written below:
 
 1. Updated libraries
 2. Added builtin configuration tool
@@ -1240,7 +1229,7 @@ In development versions of 0.0.12.0, we've upgraded SSH.NET to 2020.0.0-beta1 ho
 
 After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've seen an error message about SSH.NET, so we've installed 2020.0.0-beta1 first, then installed KS, and found that NuGet installed it successfully. Because this brings extra steps and we wanted simplicity, we've decided to downgrade SSH.NET to 2016.1.0 as its latest stable version.
 
-## KS 0.0.12.2 (11/29/2020)
+## KS 0.0.12.2 - (11/29/2020)
 
 1. Reverted to SSH.NET version 2016.1.0 as it fixes NuGet installation error under normal circumstances. For more info, consult "The truth of SSH.NET 2020.0.0 Beta 1"
 2. Bug fixes and general improvements
@@ -1361,8 +1350,6 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 ## KS 0.0.16.0 (6/12/2021)
 
-This release is a huge release, so what's new is written below:
-
 1. Added new screensavers
 2. Dynamic themes support
 3. Added number of times optional argument to ping
@@ -1416,18 +1403,3 @@ This release is a huge release, so what's new is written below:
 
 1. Added support for spaces in commands for mods and aliases
 2. Better mod conflict detection
-
-## KS 0.0.17.0 (7/4/2021)
-
-1. Fixed the sudden "Invalid path" when trying to execute a non-existent mod/alias that contains the space in their command.
-2. Added FaderBack
-3. Fade-ins in Fader and FaderBack are now smoother
-4. WebAlerts are now handled in mail shell
-5. Extended information in modinfo
-6. Added custom prompt styles for RSS, Text Edit, and ZIP Shell
-7. Improvements regarding parsing RSS feeds
-8. General improvements and bug fixes
-
-## KS 0.0.17.1 (7/17/2021)
-
-1. Better handling for empty folders in List
