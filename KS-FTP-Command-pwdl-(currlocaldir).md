@@ -1,4 +1,4 @@
-## currlocaldir or pwdl (S)FTP command
+## currlocaldir or pwdl FTP command
 
 ### Summary
 

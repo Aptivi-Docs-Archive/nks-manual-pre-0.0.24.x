@@ -1,4 +1,4 @@
-## download or get (S)FTP command
+## download or get FTP command
 
 ### Summary
 

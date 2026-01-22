@@ -1273,37 +1273,3 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 ## KS 0.0.14.2 (2/1/2021)
 
 1. Added mitigation for Windows 10 NTFS corruption and BSOD
-
-## KS 0.0.15.0 (2/22/2021)
-
-1. Added BedOS, 3Y-Diamond, and TealerOS colors
-2. Allowed specifying city name in weather command
-3. Made `calc` use string evaluator
-4. Fixed NullReferenceException when running maintenance mode
-5. Added Irish and Welsh languages
-6. Now time offsets can display a plus sign
-7. General improvements
-8. Added new text edit commands, including `querychar`
-9. Fixed new instances of text editor not "opening" files after closing the first session
-10. Added progress implementation to notification system
-11. Fixed console output messup in certain situations
-12. Users are free to turn on/off text edit autosave and set interval
-13. Added text changed indicator
-14. Added conflict detection to mod parser
-15. Now you're free to choose to record remote debug chat logs or not
-16. Fixed crash on startup in Linux
-17. Ping continues even if one device can't be pinged
-18. Screensaver timeouts are now customizable except for AptErrorSim, HackUserFromAD, and Dissolve
-
-## KS 0.0.15.1 (2/23/2021)
-
-1. Fixed unlocalized strings in 0.0.15.0
-2. Added missing string for SSH FTP help entry
-
-## KS 0.0.15.2 (WIP)
-
-This version is WIP as of 2/23/2021
-
-## KS 0.0.16.0 (WIP)
-
-THis version is WIP as of 2/23/2021

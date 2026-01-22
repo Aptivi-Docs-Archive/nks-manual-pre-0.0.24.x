@@ -1,4 +1,4 @@
-## changelocaldir or cdl (S)FTP command
+## changelocaldir or cdl FTP command
 
 ### Summary
 

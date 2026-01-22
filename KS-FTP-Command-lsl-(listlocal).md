@@ -1,4 +1,4 @@
-## listlocal or lsl (S)FTP command
+## listlocal or lsl FTP command
 
 ### Summary
 
