@@ -1246,30 +1246,3 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 ## KS 0.0.13.1 (12/24/2020)
 
 1. Added current directory placeholder
-
-## KS 0.0.14.0 (1/21/2021)
-
-1. Added executable file running
-2. Fixed NullReferenceException when parsing Nothing in all printing commands in TextWriterColor
-3. Updated libraries
-4. Used Inxi.NET for hardware probing
-5. Added mail message preview implementation
-6. Fixed inconsistencies in network section of settings command
-7. Removed `listdrives` and `listparts` in favor of `sysinfo` showing hard drive information
-8. Added color change to Settings, removing `setcolors`
-9. Added a way to get the target link in SFTP directory listing
-10. Fixed NullReferenceException when trying to change remote SFTP directory
-11. Fixed local SFTP directory not changing
-12. Added custom shell input prompt support
-13. Removed Slot Probe in favor of rewritten hardware probe
-14. Added Bouncing Block Screensaver
-
-## KS 0.0.14.1 (1/29/2021)
-
-1. Fixed wrong UESH message if command is not found
-2. DoCalc is obsolete
-3. Now bouncing block settings are customizable
-
-## KS 0.0.14.2 (2/1/2021)
-
-1. Added mitigation for Windows 10 NTFS corruption and BSOD

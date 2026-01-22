@@ -49,12 +49,10 @@ Each entry mentioned below can take either False, or True.
 
 ### Shell
 
+Each entry mentioned below can take either True, or False.
+
 1. Colored Shell: You can add support for coloring the shell.
 2. Simplified Help Command: You can list the commands in the comma-separated form.
-3. Prompt Style: Prompt style. Leave blank to use default style. It only affects the main shell. Placeholders here are parsed.
-4. FTP Prompt Style: Prompt style. Leave blank to use default style. It only affects the FTP shell. Placeholders here are parsed.
-5. Mail Prompt Style: Prompt style. Leave blank to use default style. It only affects the mail shell. Placeholders here are parsed.
-6. SFTP Prompt Style: Prompt style. Leave blank to use default style. It only affects the SFTP shell. Placeholders here are parsed.
 
 ### Network
 
@@ -66,7 +64,6 @@ Each entry mentioned below can take either False, or True.
 6. Log FTP IP address: Whether or not to log FTP IP address in the debugger log.
 7. Return only first FTP profile: If true, uses the first working profile to connect to the FTP server.
 8. Show progress bar while downloading or uploading from `get` or `put` command: Self-explanatory
-9. Show mail message preview: Self-explanatory
 
 ### Screensaver
 
@@ -77,13 +74,11 @@ Each entry mentioned below can take either False, or True.
 1. GlitterColor - Activate 255 Color Mode: See above
 1. Lines - Activate 255 Color Mode: See above
 1. Dissolve - Activate 255 Color Mode: See above
-1. BouncingBlock - Activate 255 Color Mode: See above
 1. ColorMix - Activate True Color Mode: If true, uses true colors.
 1. Disco - Activate True Color Mode: See above
 1. GlitterColor - Activate True Color Mode: See above
 1. Lines - Activate True Color Mode: See above
 1. Dissolve - Activate True Color Mode: See above
-1. BouncingBlock - Activate True Color Mode: See above
 1. Disco - Cycle Colors: Cycles the colors based on the color mode instead of random colors.
 1. BouncingText - Text Shown: The text that is shown in BouncingText. If the text is longer than console width, it will be truncated by 15 characters.
 
