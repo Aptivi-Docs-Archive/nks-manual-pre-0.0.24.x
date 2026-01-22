@@ -1,4 +1,4 @@
-## put (S)FTP command
+## upload or put (S)FTP command
 
 ### Summary
 
@@ -12,9 +12,9 @@ For example, if you're adding the picture of the New Delhi city using the PNG fo
 
 ### Command usage
 
-* put (file)
+* upload/put (file)
 
 ### Examples
 
-* put Win10-Sep2021-x64.iso: Puts the "Win10-Sep2021-x64.iso" to the current working server directory
+* upload Win10-May2019-x64.iso: Puts the "Win10-May2019-x64.iso" to the current working server directory
 * put urls.txt: Puts the "urls.txt" to the current working server directory

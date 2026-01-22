@@ -1,4 +1,4 @@
-## get (S)FTP command
+## download or get (S)FTP command
 
 ### Summary
 
@@ -10,9 +10,9 @@ Downloads the binary or text file and saves it to the current working local dire
 
 ### Command usage
 
-* get (file)
+* download/get (file)
 
 ### Examples
 
-* get text.txt: Downloads the text file named "text.txt"
+* download text.txt: Downloads the text file named "text.txt"
 * get shanghai.png: Downloads the binary image file that shows you the Shanghai city in China and saves it to "shanghai.png"

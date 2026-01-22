@@ -1,4 +1,4 @@
-## cdl (S)FTP command
+## changelocaldir or cdl (S)FTP command
 
 ### Summary
 
@@ -10,10 +10,10 @@ This command lets you change your local directory in your hard drives to another
 
 ### Command usage
 
-* cdl (directory/..)
+* changelocaldir/cdl (directory/..)
 
 ### Examples
 
-* cdl C:\Users\Owner\Desktop: This will change your local directory to C:\Users\Owner\Desktop
-* cdl Stuff: This will change your local directory to Stuff in your current working directory
+* changelocaldir C:\Users\Owner\Desktop: This will change your local directory to C:\Users\Owner\Desktop
+* changelocaldir Stuff: This will change your local directory to Stuff in your current working directory
 * cdl ..: This will go to a parent directory for the current working directory (go back)

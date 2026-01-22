@@ -1,4 +1,4 @@
-## mv FTP command
+## move or mv FTP command
 
 ### Summary
 
@@ -10,9 +10,9 @@ If you manage the FTP server and wanted to move a file or a directory from a rem
 
 ### Command usage
 
-* mv (source) (destination)
+* move/mv (source) (destination)
 
 ### Examples
 
-* mv Linux Systems: Moves the Linux folder to the Systems folder
+* move Linux Systems: Moves the Linux folder to the Systems folder
 * mv shanghai.png Cities: Moves the shanghai.png to the Cities folder

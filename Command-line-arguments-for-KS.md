@@ -4,7 +4,7 @@ You can run these arguments to make the simulator behave differently, by running
 ```cmd
 choco install ks
 "Kernel Simulator.exe" debug
-"Kernel Simulator.exe" testMod ModToBeTested.vb
+"Kernel Simulator.exe" testMod ModToBeTested.m
 ```
 
 ### Useful arguments

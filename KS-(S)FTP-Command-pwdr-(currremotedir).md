@@ -1,4 +1,4 @@
-## pwdr (S)FTP command
+## currremotedir or pwdr (S)FTP command
 
 ### Summary
 
@@ -10,4 +10,5 @@ This FTP command tells you what is the remote directory in the FTP server you're
 
 ### Command usage
 
+* currremotedir
 * pwdr

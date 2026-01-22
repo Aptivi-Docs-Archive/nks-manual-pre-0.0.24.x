@@ -334,13 +334,6 @@ The changelog says that it has better Error Handling for "ping" command and fixe
 3. Ping attempts can now be repeated when there is an error
 4. The unitconv help message when the user didn't enter enough arguments is now updated to reflect the new units.
 
-## KS 0.0.4.8 (4/30/2021)
-
-1. Removed panicsim
-2. Fixed time and date not showing on reboot
-3. Now help displays "no help" when command is not found
-4. Fixed help usage showing if the command and arguments are written
-
 ## KS 0.0.4.9 (7/21/2018)
 
 The changelog says that it has better Error Handling for "unitconv" command, Added temporary aliases (not final because there is no "showaliases" command), fix some bugs, added time zones ("showtdzone", and show current time zone in "showtd"), Added "alias", "chmal", and "showmal", Made MOTD after login customizable, Allowed special characters on passwords to ensure security, Made Kernel Simulator single-instance to avoid interferences, and more.
@@ -1103,10 +1096,6 @@ This release is probably the smallest major release because we have time constra
 
 1. Fixed OutOfMemory exception hashing large files
 
-## KS 0.0.10.2 (4/14/2021)
-
-1. Fixed NullReferenceException when trying to get symlink target (backported)
-
 ## Truth about sound libraries
 
 Several releases ago, we have released `speak` and `soundtest` commands using NAudio as the library to handle sounds. It has worked fine in our test environment that's running Windows. We have assumed that everything is fine, until we've done the following:
@@ -1311,95 +1300,10 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 1. Fixed unlocalized strings in 0.0.15.0
 2. Added missing string for SSH FTP help entry
 
-## KS 0.0.15.2 (3/4/2021)
+## KS 0.0.15.2 (WIP)
 
-1. Use vt100 terminal (nano is still flaky)
-2. Fixed crash on next reboot when hardware probing fails
-3. Implemented percentage indicator for notification
+This version is WIP as of 2/23/2021
 
-## KS 0.0.15.3 (3/9/2021)
+## KS 0.0.16.0 (WIP)
 
-1. Added category indicator to settings
-2. Improved sysinfo viewing in languages other than English
-3. Disabled cached hardware probing
-
-## KS 0.0.15.4 (3/12/2021)
-
-1. Removed listdrives and listparts help commands
-2. Now help shows message when invalid command is entered
-
-## KS 0.0.15.5 (3/12/2021)
-
-1. General improvements
-2. Fixed profile listing being offset by 1
-3. Use ftp:// instead of ftps:// by default
-
-## KS 0.0.15.6 (3/17/2021)
-
-1. General improvements
-2. Now profile answer takes more than one digit.
-
-## KS 0.0.15.7 (3/21/2021)
-
-1. Fixed percentage of notification not clearing
-2. Added option to set current directory from settings
-
-## KS 0.0.15.8 (4/14/2021)
-
-1. Fixed NullReferenceException when trying to get symlink target
-
-## KS 0.0.16.0 (6/12/2021)
-
-1. Added new screensavers
-2. Dynamic themes support
-3. Added number of times optional argument to ping
-4. Added two color types (Warning and Option)
-5. Added four new color themes
-6. Added new commands
-7. Restored GPU probing
-8. General improvements and bug fixes
-9. Added name support to remote debugger
-10. Fixed some filesystem API functions not neutralizing path
-11. Now the weather command lets you list cities
-12. All configuration files migrated to JSON for easier access
-13. Added speed dial support for SFTP
-14. Fixed issues connecting to any FTP server using quickconnect
-15. Fixed profile selection in speed dials that contain more than 9 profiles
-16. Added fast string evaluation
-17. User will be notified if there was an error downloading debug symbols for KS
-18. Added new events
-19. Added recently fired event list
-20. Removed beep synth and debuglog commands
-21. Added new console writers and other features to the API
-22. Fixed various bugs
-23. Added two new RPC commands
-24. Added the Anonymous permission type
-25. Fixed regression about adduser
-26. Improved help command on remote debug
-27. Added dll support for mods and screensavers
-28. Added support for truecolor in KS
-29. SSH banner will be shown
-30. Added authentication to SSH by private key
-31. Added new languages
-32. Added first-user trigger OOBE
-33. Now providing port is optional in sshell and sshcmd
-34. Added changing port and enabling/disabling RPC
-35. Added cancellation support for executable processes
-36. Enhanced the test shell
-37. And many more changes that will surprise you...
-
-## KS 0.0.16.2 (6/12/2021)
-
-1. Fixed NullReferenceException when loading a mod command if one of the loaded mods didn't have any command
-2. Added support for .message MOTD for FTP
-3. Fader and Wipe now exit instantly
-
-## KS 0.0.16.3 (6/14/2021)
-
-1. Fixed DLL-based screensavers not loading
-2. Fixed external programs (ffmpeg, ...) not using current working directory
-
-## KS 0.0.16.4 (6/18/2021)
-
-1. Added support for spaces in commands for mods and aliases
-2. Better mod conflict detection
+THis version is WIP as of 2/23/2021
