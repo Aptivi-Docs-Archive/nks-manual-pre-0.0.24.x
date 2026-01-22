@@ -237,8 +237,4 @@ It lists all the commands and its usages.
 
 ## exit
 
-It exits the test shell, and starts up the kernel.
-
-## shutdown
-
 It shuts down the system.
