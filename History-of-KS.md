@@ -1048,38 +1048,3 @@ This release is probably the smallest major release because we have time constra
 1. Updated libraries
 2. Added IMAP Shell
 3. Fixed kernel crash if remote debugger failed to start
-4. Added Slovak language
-5. Added comment for `Languages` in config
-
-## KS 0.0.9.1
-
-1. Updated FluentFTP
-2. Fixed `list` crashing if no page number is specified
-
-## KS 0.0.10
-
-1. Updated libraries
-2. Fixed mods not being able to access the Encryption class
-3. Simplified encryption code for mods
-4. Improved list of filesystems
-5. Fixed FTP crash when faced with multiple profiles
-6. Now FTP addresses starting with `ftpes://` will also be accepted
-7. Made FTP profile listing more clear
-8. Now the IMAP client will tell you if there's an attachment when reading
-9. Fixed misleading message when reading the first message
-10. Added scripting
-11. Fixed IMAP shell crash when idle
-12. Now error messages have their own color
-13. Restored `echo`, `beep`, and `choice` commands from 0.0.1 for script implementation
-14. Added `input` command
-15. Now IMAP client shows newest messages first
-16. Fixed unexpected kernel crash when the IMAP shell crashed
-17. Added debugging messages in IMAP shell
-18. Added other folder support to IMAP client
-19. Added code documentation for modders and devs using Visual Studio
-20. Added usage commands support for FTP
-21. Added new events for mods
-
-## KS 0.0.10.1
-
-1. Fixed OutOfMemory exception hashing large files
