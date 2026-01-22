@@ -2,15 +2,15 @@
 
 ### Summary
 
-Calculates the sum of a file
+Calculates the sum of files
 
 ### Description
 
-Calculating the hash sum of files is important, because it lets users verify if the file is corrupt or not. It calculates the sum of a file using either the MD5, SHA1, or SHA256 algorithms.
+Calculating the hash sum of files is important, because it lets users verify if the file is corrupt or not. It calculates the sum of files using either the MD5 or SHA256 algorithms.
 
 ### Command usage
 
-* sumfile (MD5/SHA1/SHA256) (file)
+* sumfile (MD5/SHA256) (file)
 
 ### Examples
 

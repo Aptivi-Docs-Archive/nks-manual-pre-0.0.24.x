@@ -6,7 +6,7 @@ We wrote the kernel booting procedure, log-in, and the shell which includes comm
 
 ## KS 0.0.1
 
-In the release of 0.0.1, it originally included the prober and their codes are in the `Kernel.vb` codefile, but that seemed irrelevant and messy.
+In the release of 0.0.1, it originally included the prober and their codes are in the Kernel.vb codefile, but that seemed irrelevant and disorganizational.
 
 It also included the original log-in and shell, but it seems that on the booting procedure, it has generated the following output on our spare Windows 10 laptop (tried now):
 
@@ -54,7 +54,7 @@ Some commands has their own aliases, and some commands report "This kernel is no
 
 Seems that both (1) and (3) newlines are completely unnecessary. Also, the output of "lsdrivers" is somehow colored white when this version of kernel isn't supposed to have colors on outputs.
 
-Also, it has these 2 screensavers, Disco, and BW Disco `future-eyes-destroyer`
+Also, it has these 2 screensavers, Disco, and BW Disco (future-eyes-destroyer)
 
 As soon as you run Disco, it will show the amazing disco effect, but it has a bug when you exit when the BG color is other than black that when you press ENTER, the BG color stays and prints the shell prompt then clears the BG color without clearing the screen, and when you type in commands, it has a black box around the written characters. Same thing as the output. When you reboot, everything will be fine.
 
@@ -1024,27 +1024,3 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 3. Now, the `ftp` command no longer reports an error if you have appended `ftp://` or `ftps://` before the IP address or hostname, for ex. `ftp://ftp.us.debian.org`
 4. Added `rexec` arguments to command help
 5. Updated `setcolors` and `setsaver` help commands to their latest versions
-
-## KS 0.0.8.5
-
-1. Updated libraries
-2. Removed filesystem structure parsing
-3. Permanent list of usernames and passwords
-4. Now, "Command defined by" part will update everytime a user wants to change language
-5. Fixed CPU usage being high at all times; the Notifications will be listened to every 10 milliseconds instead of instantly
-6. Added 24-bit true color testing test command. Use `testtruecolor <R;G;B>` to test, implying that R, G, and B isn't greater than 255 or less than 0.
-7. You can see passwords as stars
-8. Added Bengali and Punjabi languages
-9. Added `args` cmdline argument in case config can't be used
-10. Made `search` show line number on every match
-11. Added forgotten `search` help command.
-12. Added SHA1 algorithm to `sumfile` and test shell
-13. Added `sumfiles` command
-
-## KS 0.0.9
-
-This release is probably the smallest major release because we have time constraints and the volume of work. We promise that the next major release, 0.0.10, will bring many features, bug fixes, and more.
-
-1. Updated libraries
-2. Added IMAP Shell
-3. Fixed kernel crash if remote debugger failed to start

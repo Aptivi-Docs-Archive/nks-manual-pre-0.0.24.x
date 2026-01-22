@@ -10,9 +10,4 @@ If you're finished with everything and don't want to do something else on your c
 
 ### Command usage
 
-* shutdown [computerIP]
-
-### Examples
-
-* shutdown: Initiates a normal shutdown
-* shutdown 192.168.1.101: Initiates a normal shutdown on 192.168.1.101, assuming that the target is running KS.
+* shutdown
