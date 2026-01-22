@@ -56,9 +56,6 @@ For more information about every command, click the command.
 | [[calendar\|KS Command calendar]]                     | Simple calendar
 | [[clearfiredevents\|KS Command clearfiredevents]]     | Clears the fired events
 | [[copy\|KS Command copy]]                             | Copies the source file to the destination
-| [[colorhextorgb\|KS Command colorhextorgb]]           | Converts the hexadecimal representation of the color to RGB numbers.
-| [[colorhextorgbks\|KS Command colorhextorgbks]]       | Converts the hexadecimal representation of the color to RGB numbers in KS format.
-| [[colorrgbtohex\|KS Command colorrgbtohex]]           | Converts the color RGB numbers to hex.
 | [[combine\|KS Command combine]]                       | Combines the two text files or more into the output file
 | [[convertlineendings\|KS Command convertlineendings]] | Converts the line endings in text files
 | [[dismissnotif\|KS Command dismissnotif]]             | Dismisses a specific notification.
@@ -69,7 +66,6 @@ For more information about every command, click the command.
 | [[find\|KS Command find]]                             | Finds a specified file
 | [[firedevents\|KS Command firedevents]]               | Lists all fired events
 | [[ftp\|KS Command ftp]]                               | You can transfer files from/to an FTP server, and interact with the servers.
-| [[genname\|KS Command genname]]                       | Name generator
 | [[get\|KS Command get]]                               | Downloads a file from the specified URL.
 | [[gettimeinfo\|KS Command gettimeinfo]]               | Gets the time information for the specified time
 | [[hexedit\|KS Command hexedit]]                       | Opens a binary file to the hex editor
