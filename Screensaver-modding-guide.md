@@ -2,17 +2,31 @@
 
 The screensaver is the idle process that will activate if your computer went idle. You can also see the default screensaver by savescreen that is set by you or by the kernel.
 
-The screensaver can also be customized, and we'll teach you how to make your first screensaver, to make from the simplest screensavers to the legendary ones. The custom screensavers are glorified dynamic mods.
+The screensaver can also be customized, and we'll teach you how to make your first screensaver, to make from the simplest screensaver to legendary ones.
 
-To get started to our Kernel Simulator API, visit [this page](https://eoflaoe.github.io/Kernel-Simulator/).
+The screensavers are glorified mods that can be either a traditional mod or a dynamic one.
 
 ## How to start your own screensaver on Visual Studio?
 
-We recommend following the template repository for making your own screensaver [here](https://github.com/EoflaOE/KSScreensaverTemplate).
+If you're going to make a screensaver based on traditional mod codebase, you can follow these steps:
 
-If you're going to make a screensaver, you can follow these steps:
+1. Repeat steps 1-8 from the Modding guide (traditional)
+2. On the Compile section, click on Build Events, then write this on the Post-build event command line:
+   - If you're using VB:
+```cmd
+   copy ..\..\ModFile.vb ..\..\..\..\ModFile.ss.vb
+   del /Q *.*
+```
+   - If you're using C#:
+```cmd
+   copy ..\..\ModFile.cs ..\..\..\..\ModFile.ss.cs
+   del /Q *.*
+```
+3. Repeat steps 10-13 from the Modding guide (traditional), as well as steps 1-3 from the creation steps, but replace the Imports KS.ModParser with Imports KS.Screensaver
 
-1. Repeat steps 1-5 from the Modding guide, as well as steps 1-3 from the creation steps, but replace the Imports KS.ModParser with Imports KS.Screensaver
+If you're going to use a dynamic mod codebase, follow these steps:
+
+1. Repeat steps 1-7 from the Modding guide (dynamic), as well as steps 1-3 from the creation steps, but replace the Imports KS.ModParser with Imports KS.Screensaver
 
 Now, follow these steps:
 
@@ -52,7 +66,7 @@ Now, follow these steps:
 ## Optional stuff
 
 1. You can make your subs anywhere on the class, but if:
-   - they're on the different class, make a separate code file for it:
+   - they're on the different class, either press Enter on End Class and make a public new class that stores new subs (traditional mod), or make a separate code file for it (dynamic mod):
 ```vb
 Public Class AnotherClass
     'Your definitions below, and so your subs, functions, interfaces, etc.
@@ -66,8 +80,8 @@ End Class
    - Put your sub call on one of the three subs that implements the ICustomSaver interface. Ex. If you're going to make a sub that's going to be called on screensaver display, place your sub call on the ScrnSaver() sub, and then your code on your sub.
 3. You can put your custom referenced assemblies in the beginning of your code. Refer to the Custom Referenced Assemblies section in Modding guide for more information.
 4. If you're going to add imports, these rules must be met:
-   - Don't import KS by itself. KS does that automatically
-   - When importing modules/classes like TextWriterColor, it's written like this: `Imports KS.TextWriterColor`
+    - Don't import KS by itself. KS does that automatically
+    - When importing modules/classes like TextWriterColor, it's written like this: `Imports KS.TextWriterColor`
 
 ## Examples
 
@@ -75,10 +89,13 @@ Here are two examples of how to make a screensaver:
 
 ### In-Console Message Box, and Soon, Overnight, or Rude (Go away...) messages
 
-The back message box screensaver tells people that the computer owner is gone, or the owner tells that they should go away because there were important things going on in their computers. This is achieved in XLock in old Linux systems by putting 3 modes, Soon, Overnight, and Rude.
+The back message box screensaver tells people that the computer owner is gone, or the owner tells that they should go away because there is important things going on in their computers. This is achieved in XLock in old Linux systems by putting 3 modes, Soon, Overnight, and Rude.
 
-1. Write below the (Assume that your mod name is SOR) Public Class SOR: `Implements ICustomSaver`
-2. Write above the Public Class SOR:
+1. Right-click on the project, and go to Add > Class
+2. Name your screensaver, but leave the .vb intact. Your mod name should be the one that is included in the Post-build build event. If your mod name is changed, you must also change the post-build event for the changes to be reflected.
+3. Click Add, and the code will be ready.
+4. Write below the (Assume that your mod name is SOR) Public Class SOR: `Implements ICustomSaver`
+5. Write above the Public Class SOR:
 ```vb
     Imports System
     Imports System.Threading
@@ -87,8 +104,8 @@ The back message box screensaver tells people that the computer owner is gone, o
     Imports KS.TextWriterColor
     Imports KS.Login
 ```
-3. You should get errors saying that these subs should be created.
-4. Make your start screensaver event handler by writing:
+6. You should get errors saying that these subs should be created.
+7. Make your start screensaver event handler by writing:
 ```vb
     Public Property Initialized As Boolean Implements ICustomSaver.Initialized
     Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
@@ -100,19 +117,19 @@ The back message box screensaver tells people that the computer owner is gone, o
         Initialized = True
     End Sub
 ```
-5. Since we're not implementing anything before displaying screensaver, we're going to leave this blank:
+8. Since we're not implementing anything before displaying screensaver, we're going to leave this blank:
 ```vb
     Sub PreDisplay() Implements ICustomSaver.PreDisplay
     End Sub
 ```
-6. Write above the Property Initialized...:
+9. Write above the Property Initialized...:
 ```vb
     Public SOR_Random As New Random() 'Initializes the random number generator
     Public S_Random As New Random() 'Initializes the random number generator
     Public O_Random As New Random() 'Initializes the random number generator
     Public R_Random As New Random() 'Initializes the random number generator
 ```
-7. Write on the ScrnSaver() sub:
+9. Write on the ScrnSaver() sub:
 ```vb
     Console.Clear()
     If Custom.CancellationPending = True Then 'This will fix the issue for the task being busy.
@@ -133,7 +150,7 @@ The back message box screensaver tells people that the computer owner is gone, o
     End Select
     Thread.Sleep(10000)
 ```
-8. You may need to create 1 function and 2 subs for this to work. Write them below the last End Sub:
+11. You may need to create 1 function and 2 subs for this to work. Write them below the last End Sub:
 ```vb
     Public Shared Function ParsePlaces(ByVal text As String)
         text = text.Replace("<OWNER>", signedinusrnm)
@@ -164,40 +181,38 @@ The back message box screensaver tells people that the computer owner is gone, o
         InitializeBar(text.Length)
     End Sub
 ```
-9. The code should look like this:
+12. The code should look like this:
 ```vb
+    Imports System
     Imports System.Threading
-    Imports KS.ConsoleBase.ColorTools
-    Imports KS.Misc.Probers
-    Imports KS.Misc.Screensaver
-    Imports KS.Misc.Writers.ConsoleWriters
-
+    Imports System.Collections.Generic
+    Imports KS.Screensaver
+    Imports KS.TextWriterColor
+    Imports KS.Login
     Public Class SoonOvernightRude
         Implements ICustomSaver
         Public Property Initialized As Boolean Implements ICustomSaver.Initialized
         Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
         Public Property SaverName As String Implements ICustomSaver.SaverName
         Public Property SaverSettings As Dictionary(Of String, Object) Implements ICustomSaver.SaverSettings
-
-        Public SOR_Random As New Random()
-        Public S_Random As New Random()
-        Public O_Random As New Random()
-        Public R_Random As New Random()
-
+        Public SOR_Random As New Random() 'Initializes the random number generator
+        Public S_Random As New Random() 'Initializes the random number generator
+        Public O_Random As New Random() 'Initializes the random number generator
+        Public R_Random As New Random() 'Initializes the random number generator
         Sub InitSaver() Implements ICustomSaver.InitSaver
-            Write("Set this screensaver as default using ""setsaver SORSS""", True, ColTypes.Neutral)
+            W("Set this screensaver as default using ""setsaver SORSS""", True, ColTypes.Neutral)
             SaverName = "SORSS"
             Initialized = True
         End Sub
-
         Sub PreDisplay() Implements ICustomSaver.PreDisplay
         End Sub
-
         Sub PostDisplay() Implements ICustomSaver.PostDisplay
         End Sub
-
         Sub ScrnSaver() Implements ICustomSaver.ScrnSaver
             Console.Clear()
+            If Custom.CancellationPending = True Then 'This will fix the issue for the task being busy.
+                Exit Sub
+            End If
             Dim SOR_Integer As Integer = SOR_Random.Next(1, 4) 'Chooses whether it's Soon, Overnight or Rude
             Dim Soon_MsgID As Integer = S_Random.Next(0, 2) 'Selects messages in the Soon array
             Dim Over_MsgID As Integer = O_Random.Next(0, 2) 'Selects messages in the Overnight array
@@ -211,43 +226,44 @@ The back message box screensaver tells people that the computer owner is gone, o
                 Case 3 'Rude
                     WriteMsg(SOR_Integer, Rude_MsgID)
             End Select
-            Thread.Sleep(10000)
+        Thread.Sleep(10000)
         End Sub
-
-        Public Shared Sub InitializeBar(strlen As Integer)
-            Write("   +-", False, ColTypes.Neutral)
+        Public Shared Function ParsePlaces(ByVal text As String)
+            text = text.Replace("<OWNER>", signedinusrnm)
+            Return text
+        End Function
+        Public Shared Sub InitializeBar(ByVal strlen As Integer)
+            W("   +-", False, ColTypes.Neutral)
             For l As Integer = 0 To strlen - 1
-                Write("-", False, ColTypes.Neutral)
+                W("-", False, ColTypes.Neutral)
             Next
-            Write("-+", True, ColTypes.Neutral)
+            W("-+", True, ColTypes.Neutral)
         End Sub
-
-        Public Shared Sub WriteMsg(TypeID As Integer, MsgID As Integer)
-            Dim BackMessages As String() = {"<user> will be back soon.", "<user> is busy. He will be back soon."}
-            Dim OvernightMsg As String() = {"It seems that <user> will be back overnight", "He'll be back overnight."}
-            Dim RudeMessages As String() = {"Can you go away?", "Go away, <user> will be back soon", "<user> isn't here. Go away."}
+        Public Shared Sub WriteMsg(ByVal TypeID As Integer, ByVal MsgID As Integer)
+            Dim BackMessages As String() = {"<OWNER> will be back soon.", "<OWNER> is busy. He will be back soon."}
+            Dim OvernightMsg As String() = {"It seems that <OWNER> will be back overnight", "He'll be back overnight."}
+            Dim RudeMessages As String() = {"Can you go away?", "Go away, <OWNER> will be back soon", "<OWNER> isn't here. Go away."}
             Dim text As String = ""
             Select Case TypeID
                 Case 1
-                    text = ProbePlaces(BackMessages(MsgID))
+                    text = ParsePlaces(BackMessages(MsgID))
                 Case 2
-                    text = ProbePlaces(OvernightMsg(MsgID))
+                    text = ParsePlaces(OvernightMsg(MsgID))
                 Case 3
-                    text = ProbePlaces(RudeMessages(MsgID))
+                    text = ParsePlaces(RudeMessages(MsgID))
             End Select
             InitializeBar(text.Length)
-            Write("   | {0} |", True, ColTypes.Neutral, text)
+            W("   | {0} |", True, ColTypes.Neutral, text)
             InitializeBar(text.Length)
         End Sub
-
     End Class
 ```
-10. Run the build. When the build is successful, ignore the dialog box that appears.
-11. Run the target KS once you copied the generated `.dll` file, set as default, and run savescreen.
+13. Run the build. When the build is successful, ignore the dialog box that appears.
+14. Run your Kernel Simulator you've just referenced to in your project, and load, set as default, and run savescreen.
 
 ### Simple Blank screen
 
-1. Write below the (Assume that your mod name is Blank) Public Class Blank: `Implements ICustomSaver`
+1. Repeat the steps 1-4 on the first example: In-Console Message Box, and Soon, Overnight, or Rude (Go away...) messages
 2. Write above the Public Class Blank (assuming that your classname is Blank):
 ```vb
     Imports System
@@ -278,7 +294,8 @@ Console.Clear()
 ```
 5. The code should look like this:
 ```vb
-    Imports KS.Misc.Screensaver
+    Imports System
+    Imports KS.Screensaver
     Public Class Blank
         Implements ICustomSaver
         Public Property Initialized As Boolean Implements ICustomSaver.Initialized
@@ -294,12 +311,9 @@ Console.Clear()
         Public Sub ScrnSaver() Implements ICustomSaver.ScrnSaver
             Console.Clear()
         End Sub
-        Public Sub PostDisplay() Implements ICustomSaver.PostDisplay
-        End Sub
     End Class
 ```
-6. Run the build. When the build is successful, ignore the dialog box that appears.
-7. Run the target KS once you copied the generated `.dll` file, set as default, and run savescreen.
+5. Repeat the steps 13-14 on the first example: In-Console Message Box, and Soon, Overnight, or Rude (Go away...) messages
 
 ## More examples
 

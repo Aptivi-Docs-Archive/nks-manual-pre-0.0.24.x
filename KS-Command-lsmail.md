@@ -1,4 +1,4 @@
-## mail command
+## lsmail command
 
 ### Summary
 
@@ -20,8 +20,8 @@ List of some IMAP addresses (majority have the port of 993, and is encrypted usi
 
 ### Command usage
 
-* `mail [emailAddress]`
+* `lsmail [emailAddress]`
 
 ### Examples
 
-* `mail john.smith@mail.com`: Opens the IMAP shell and tries to log in to john.smith@mail.com
+* `lsmail john.smith@mail.com`: Opens the IMAP shell and tries to log in to john.smith@mail.com
