@@ -1061,16 +1061,6 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 1. Removed `speak` command
 2. Backported improvements to login and screensaver from 0.0.16.0
 
-## KS 0.0.8.7 (8/22/2021)
-
-1. Backported improvements
-
-## KS 0.0.8.8 (8/24/2021)
-
-1. Fixed parsing user line created in later versions of KS (<=0.0.15)
-2. Improved the output of list command
-3. Reading contents now not blocking
-
 ## KS 0.0.9.0 (4/23/2020)
 
 This release is probably the smallest major release because we have time constraints and the volume of work. We promise that the next major release, 0.0.10, will bring many features, bug fixes, and more.
@@ -1262,10 +1252,6 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 2. Fixed inconsistencies regarding rexec command
 3. Fixed RPC commands not listening
 
-## KS 0.0.12.4 (8/19/2021)
-
-1. Backported fixes from 0.0.16.0 and 0.0.19.0
-
 ## KS 0.0.13.0 (12/20/2020)
 
 1. Added SHA512 encryption algorithm
@@ -1278,10 +1264,6 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 ## KS 0.0.13.1 (12/24/2020)
 
 1. Added current directory placeholder
-
-## KS 0.0.13.2 (8/19/2021)
-
-1. Backported fixes from 0.0.16.0 and 0.0.19.0
 
 ## KS 0.0.14.0 (1/21/2021)
 
@@ -1309,10 +1291,6 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 ## KS 0.0.14.2 (2/1/2021)
 
 1. Added mitigation for Windows 10 NTFS corruption and BSOD
-
-## KS 0.0.14.3 (8/29/2021)
-
-1. Backported fixes from 0.0.19.0
 
 ## KS 0.0.15.0 (2/22/2021)
 
@@ -1376,10 +1354,6 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 ## KS 0.0.15.8 (4/14/2021)
 
 1. Fixed NullReferenceException when trying to get symlink target
-
-## KS 0.0.15.9 (8/29/2021)
-
-1. Backported fixes from 0.0.19.0
 
 ## KS 0.0.16.0 (6/12/2021)
 
@@ -1448,10 +1422,6 @@ This release is a huge release, so what's new is written below:
 
 1. Backported a fix from version 0.0.18.0
 
-## KS 0.0.16.7 (8/19/2021)
-
-1. Backported fixes from 0.0.19.0
-
 ## KS 0.0.17.0 (7/4/2021)
 
 1. Fixed the sudden "Invalid path" when trying to execute a non-existent mod/alias that contains the space in their command.
@@ -1476,10 +1446,6 @@ This release is a huge release, so what's new is written below:
 
 1. Backported two fixes from version 0.0.18.0
 
-## KS 0.0.17.4 (8/25/2021)
-
-1. Backported fixes from 0.0.19.0
-
 ## KS 0.0.18.0 (8/2/2021)
 
 1. Added SHA384 support
@@ -1500,34 +1466,3 @@ This release is a huge release, so what's new is written below:
 
 1. Fixed BeatFader taking time to exit
 2. Fixed extra newline in separator if location is two lines lower
-
-## KS 0.0.18.2 (8/24/2021)
-
-1. Backported fixes from 0.0.19.0
-
-## KS 0.0.19.0 (8/24/2021)
-
-1. Added folder download/upload to FTP
-2. Added option to write full color code in ColorWheel
-3. Added JSON minifier
-4. Added optional output support for jsonbeautify/jsonminify
-5. Added the Kazakh and Yoruba languages
-6. Added the Linotypo and Typewriter screensavers
-7. Improvements in Settings
-8. Added reading text files support in supported screensavers (only Linotypo for now)
-9. Added the mod manager
-10. Added missed character support in typo screensavers
-11. Added debugging support to screensaver
-12. Restored Turkish language
-13. Fixed cancellation not working properly in some situations
-14. General improvements and bug fixes
-
-## KS 0.0.19.1 (8/26/2021)
-
-1. Made a shortcut to KS for Windows systems (Chocolatey)
-2. Added the FlashColor screensaver
-3. Added the Gujarati language
-
-## Second-generation KS releases
-
-For second-gen releases, go to [[Release Notes for Second Generation KS]].
