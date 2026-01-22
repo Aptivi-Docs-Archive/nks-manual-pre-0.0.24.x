@@ -1,7 +1,5 @@
 # First-generation
 
-## KS 0.0.1.x series
-
 ### KS 0.0.1.0 (2/22/2018)
 
 In the release of 0.0.1.0, it originally included the prober and their codes are in the `Kernel.vb` code file, but that seemed irrelevant and messy. It also included the original log-in and shell, but it seems that on the booting procedure, it has generated the following output:
@@ -81,8 +79,6 @@ But which message? According to Meld (file comparison software), it says that th
 
 Sadly, this version has the same exact bugs as the first version.
 
-## KS 0.0.2.x series
-
 ### KS 0.0.2.0 (3/31/2018)
 
 The changelogs said that its code is re-designed, has more commands, implemented basic Internet, argument system, changing password, and more changes.
@@ -129,8 +125,6 @@ Reason for crash: The simulator tried to initialize the time and date on each re
    * Before: `Do we have this bug? <Y/N> y[root@kernel] #`
    * After: `Do we have this bug? <Y/N> y\n[root@kernel] #`
 
-## KS 0.0.3.x series
-
 ### KS 0.0.3.0 (4/30/2018)
 
 The changelog says that it fixed bugs, Log-in system rewritten, added commands, added arguments, added permission system, custom colors, and more.
@@ -173,8 +167,6 @@ In anyway, in the exact form:
 3. Added the restricted command array
 4. Every command that starts with the space is considered as a comment
 5. Now default permissions is set everytime a user is created
-
-## KS 0.0.4.x series
 
 ### KS 0.0.4.0 (5/20/2018)
 
@@ -273,8 +265,6 @@ The changelog says that it has better Error Handling for "ping" command and fixe
 3. Now help displays "no help" when command is not found
 4. Fixed help usage showing if the command and arguments are written
 
-## KS 0.0.5.0 beta versions
-
 ### KS 0.0.4.9 (7/21/2018)
 
 The changelog says that it has better Error Handling for "unitconv" command, Added temporary aliases (not final because there is no "showaliases" command), fix some bugs, added time zones ("showtdzone", and show current time zone in "showtd"), Added "alias", "chmal", and "showmal", Made MOTD after login customizable, Allowed special characters on passwords to ensure security, Made Kernel Simulator single-instance to avoid interferences, and more.
@@ -368,8 +358,6 @@ Now, the exact changes:
 ### KS 0.0.4.12 (8/16/2018)
 
 The changelog only says "Replaced disco command with a screensaver."
-
-## KS 0.0.5.x series
 
 ### KS 0.0.5.0 (9/4/2018)
 
@@ -474,8 +462,6 @@ We know very well that the laptops are slower than computers for something. If y
 5. Now shutdown and reboot command doesn't beep
 6. Added the usermanual command, but it's work in progress
 7. Now only administrators can use reloadconfig and alias commands
-
-## KS 0.0.6.0 beta versions
 
 ### KS 0.0.5.9 (12/24/2018)
 
@@ -587,8 +573,6 @@ After we got a new PC, the update has come. It has the following changes:
 3. "cdir," which shows the current directory, is now obsolete
 4. Fixed crash while rebooting the kernel
 
-## KS 0.0.6.x series
-
 ### KS 0.0.6.0 (6/19/2019)
 
 This update is as big as 0.0.4, but we have released this update to fix more problems. It is a service pack for 0.0.5.5 with the following changes:
@@ -682,8 +666,6 @@ This is the smallest update ever, although contains one important thing. The ass
 1. Updated manual page for new commands
 2. Removed currency command (unpaid)
 
-## KS 0.0.7.0 beta versions
-
 ### KS 0.0.6.9 (7/27/2019)
 
 1. Removed calculators and unit converters
@@ -738,8 +720,6 @@ NOTE: This version is a result of useless modifications to codeblocks that Googl
 
 1. Deprecated the usermanual command by custom message
 2. Made text sections for MOTD and MAL in sysinfo
-
-## KS 0.0.7.x series
 
 ### KS 0.0.7.0 (8/30/2019)
 
@@ -861,9 +841,7 @@ This release fixes the chat system "taking turns", so the chat is upgraded to ve
 4. Now cursor won't show up if the custom screensaver runs
 5. Added transliterated Russian language
 
-# First-generation, Revision 1
-
-## KS 0.0.8.x series
+## First-generation, Revision 1
 
 ### KS 0.0.8.0, a big release (2/22/2020)
 
@@ -940,16 +918,6 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 
 1. Backported a fix from 0.0.20.1
 
-### KS 0.0.8.11 (4/5/2022)
-
-1. Updated the debug symbol downloader to point to new link
-
-### KS 0.0.8.12 (5/11/2022)
-
-1. Backported improvements from 0.0.21.0
-
-## KS 0.0.9.x series
-
 ### KS 0.0.9.0 (4/23/2020)
 
 This release is probably the smallest major release because we have time constraints and the volume of work. We promise that the next major release, 0.0.10, will bring many features, bug fixes, and more.
@@ -964,8 +932,6 @@ This release is probably the smallest major release because we have time constra
 
 1. Updated FluentFTP
 2. Fixed `list` crashing if no page number is specified
-
-## KS 0.0.10.x series
 
 ### KS 0.0.10.0 (5/19/2020)
 
@@ -998,8 +964,6 @@ This release is probably the smallest major release because we have time constra
 ### KS 0.0.10.2 (4/14/2021)
 
 1. Fixed NullReferenceException when trying to get symlink target (backported)
-
-## KS 0.0.11.x series
 
 ### KS 0.0.11.0 (7/25/2020)
 
@@ -1039,9 +1003,7 @@ We can't support terrorism, so we've removed Turkish language as part of the cha
 
 1. Fixed NullReferenceException when trying to get symlink target (Backported)
 
-# First-generation, Revision 2
-
-## KS 0.0.12.x series
+## First-generation, Revision 2
 
 ### KS 0.0.12.0, a huge release (11/6/2020)
 
@@ -1139,16 +1101,6 @@ This release is a huge release, so what's new is written below:
 
 1. Backported a fix from 0.0.20.1
 
-### KS 0.0.12.7 (4/5/2022)
-
-1. Updated the debug symbol downloader to point to new link
-
-### KS 0.0.12.8 (5/11/2022)
-
-1. Backported improvements from 0.0.21.0
-
-## KS 0.0.13.x series
-
 ### KS 0.0.13.0 (12/20/2020)
 
 1. Added SHA512 encryption algorithm
@@ -1165,8 +1117,6 @@ This release is a huge release, so what's new is written below:
 ### KS 0.0.13.2 (8/19/2021)
 
 1. Backported fixes from 0.0.16.0 and 0.0.19.0
-
-## KS 0.0.14.x series
 
 ### KS 0.0.14.0 (1/21/2021)
 
@@ -1198,8 +1148,6 @@ This release is a huge release, so what's new is written below:
 ### KS 0.0.14.3 (8/29/2021)
 
 1. Backported fixes from 0.0.19.0
-
-## KS 0.0.15.x series
 
 ### KS 0.0.15.0 (2/22/2021)
 
@@ -1268,9 +1216,7 @@ This release is a huge release, so what's new is written below:
 
 1. Backported fixes from 0.0.19.0
 
-# First-generation, Revision 3
-
-## KS 0.0.16.x series
+## First-generation, Revision 3
 
 ### KS 0.0.16.0 (6/12/2021)
 
@@ -1359,16 +1305,6 @@ This release is a huge release, so what's new is written below:
 
 1. Fixed crash on startup when trying to probe hardware
 
-### KS 0.0.16.12 (4/5/2022)
-
-1. Updated the debug symbol downloader to point to new link
-
-### KS 0.0.16.13 (5/11/2022)
-
-1. Backported improvements from 0.0.21.0
-
-## KS 0.0.17.x series
-
 ### KS 0.0.17.0 (7/4/2021)
 
 1. Fixed the sudden "Invalid path" when trying to execute a non-existent mod/alias that contains the space in their command.
@@ -1401,16 +1337,6 @@ This release is a huge release, so what's new is written below:
 
 1. Updated the kernel update check for second-gen KS
 
-### KS 0.0.17.6 (4/5/2022)
-
-1. Updated the debug symbol downloader to point to new link
-
-### KS 0.0.17.7 (5/11/2022)
-
-1. Backported improvements from 0.0.21.0
-
-## KS 0.0.18.x series
-
 ### KS 0.0.18.0 (8/2/2021)
 
 1. Added SHA384 support
@@ -1439,16 +1365,6 @@ This release is a huge release, so what's new is written below:
 ### KS 0.0.18.3 (2/5/2022)
 
 1. Updated the kernel update check for second-gen KS
-
-### KS 0.0.18.4 (4/5/2022)
-
-1. Updated the debug symbol downloader to point to new link
-
-### KS 0.0.18.5 (5/11/2022)
-
-1. Backported improvements from 0.0.21.0
-
-## KS 0.0.19.x series
 
 ### KS 0.0.19.0 (8/24/2021)
 
@@ -1481,14 +1397,6 @@ This release is a huge release, so what's new is written below:
 
 1. Backported a fix from 0.0.20.1
 
-### KS 0.0.19.4 (4/5/2022)
-
-1. Updated the debug symbol downloader to point to new link
-
-### KS 0.0.19.5 (5/11/2022)
-
-1. Backported improvements from 0.0.21.0
-
-# Second-generation
+## Second-generation
 
 For second-gen releases, go to [[Release Notes for Second Generation KS]].

@@ -1,8 +1,8 @@
-## solver command
+## mathbee command
 
 ### Summary
 
-Takes you to the math solver game
+Takes you to the mathematical bee game
 
 ### Description
 
@@ -10,4 +10,4 @@ This game will give you an expression, calculates it secretly, and tells you to 
 
 ### Command usage
 
-* `solver`
+* `mathbee`

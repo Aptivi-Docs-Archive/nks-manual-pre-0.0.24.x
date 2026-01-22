@@ -17,13 +17,11 @@ Choose a page to explore.
   * [[Test Shell|Test commands for KS]]
   * [[HTTP Shell|HTTP commands for KS]]
   * [[JSON Shell|JSON commands for KS]]
-  * [[Hex Editor Shell|Hex Editor commands for KS]]
 ***
 * **Development**
   * [[Events for Mod Developers]]
   * [[Modding Guide|Modding guide]]
   * [[Screensaver Modding Guide|Screensaver modding guide]]
-  * [[Splash Guide|Custom splash guide]]
   * [[Shell Scripting|Shell scripting]]
   * [[UESH Conditions]]
   * [[Compatibility Notes for First Generation KS]]

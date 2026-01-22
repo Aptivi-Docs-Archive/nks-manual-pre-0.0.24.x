@@ -1,4 +1,4 @@
-## exitnosave text editor shell command
+## exit text editor shell command
 
 ### Summary
 
@@ -10,4 +10,4 @@ You can use this command to exit the text editor shell without saving changes.
 
 ### Command usage
 
-* `exitnosave`
+* `exit`
